@@ -1,1 +1,6 @@
 # Zernike-wavefront-sensor-model
+
+A collection of code to model the propagation of light in a Zernike wavefront sensor with Fourier transforms. Code for modeling a scalar and vector Zernike wavefront sensor is available. Both Fast Fourier transforms (FFT) and Matrix Fourier transforms (MFT) can be used; however the current implementation is with MFTs to reduce computation time. The result is pupil to focal to pupil plane propagation, where only the low spatial frequencies (defined as anything inside the dimple in the focal plane) are propagated. The reimaged pupil is reconstructed using Parseval's theorem to combine the low and high spatial frequencies. The low spatial frequency term is phase shifted in the focal plane, which is the action of the Zernike wavefront sensor. 
+
+Documentation for the Matrix Fourier transform can be found at Soummer et al. *Fast computation of Lyot-style coronagraph propagation* (2014).
+Documentation for the Zernike wavefront sensor and Vector Zernike wavefront sensor can be found at Steeves et al. *Picometer wavefront sensing using the phase-contrast technique* (2020) and Wallace et al. *Architecting, Implementing and Observing with a Metasurface vector Zernike wavefront sensor on the Keck Telescope* (2023), respectively.
